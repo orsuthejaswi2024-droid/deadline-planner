@@ -1,4 +1,3 @@
-# deadline-planner
 # Deadline Planner
 
 A small Python program that shows whether I have enough time
